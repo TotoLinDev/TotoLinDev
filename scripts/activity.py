@@ -12,7 +12,7 @@ if snapshot:
     title='Project mix'
     note='Repository activity   /   Up to 30 recent commits per project, all authors'
 else:
-    query="""query($cursor:String){user(login:"a215445-coder"){
+    query="""query($cursor:String){user(login:"TotoLinDev"){
       contributionsCollection {totalCommitContributions totalPullRequestContributions contributionCalendar{
         weeks{contributionDays{date contributionCount}}}}
       repositories(first:100,after:$cursor,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){
@@ -25,7 +25,7 @@ else:
         if result.get('errors'): raise RuntimeError(result['errors'])
         user=result['data']['user']
         batch=user['repositories']
-        repos.extend(x for x in batch['nodes'] if x['name']!='a215445-coder')
+        repos.extend(x for x in batch['nodes'] if x['name']!='TotoLinDev')
         if not batch['pageInfo']['hasNextPage']: break
         cursor=batch['pageInfo']['endCursor']
     col=user['contributionsCollection']
