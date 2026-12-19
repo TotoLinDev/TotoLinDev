@@ -2,7 +2,9 @@
 
 <p align="center"><a href="https://a215445-coder.github.io/quickukm/">Campus map ↗</a> &nbsp; · &nbsp; <a href="https://a215445-coder.github.io/signallab-hci-security/">Security simulator ↗</a> &nbsp; · &nbsp; <a href="https://github.com/a215445-coder?tab=repositories">All repositories ↗</a></p>
 
-I study computer science at <strong>Universiti Kebangsaan Malaysia</strong>. I build interfaces for the moments when a map, a warning or a golf video leaves you wondering what to do next.
+I’m a computer science student at <strong>Universiti Kebangsaan Malaysia (UKM)</strong>. I’m passionate about frontend development, artificial intelligence, and building useful products.
+
+When I’m not coding, you’ll probably find me on the golf course or reading up on cars.
 
 <img width="100%" src="assets/tools.svg" alt="React, TypeScript, Vue, Vite, Tailwind CSS, Swift, Python, FastAPI, Supabase and GitHub">
 
