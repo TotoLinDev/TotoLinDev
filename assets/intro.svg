@@ -15,7 +15,7 @@
 <circle cx="60" cy="53" r="6" fill="#58efc6"/>
 <text x="80" y="59" fill="#abbffe" font-size="17" font-weight="bold" letter-spacing="3">UKM   /   COMPUTER SCIENCE</text>
 <text x="46" y="155" font-size="88" letter-spacing="-4" font-weight="bold">Hi, I’m <tspan fill="url(#ice)">Toto.</tspan></text>
-<text x="52" y="212" font-size="25" font-family="monospace" fill="#80e7ff" clip-path="url(#typing)">&gt; I build web and iPhone apps.</text>
+<text x="52" y="212" font-size="25" font-family="monospace" fill="#80e7ff" clip-path="url(#typing)">&gt; I love computers and coding.</text>
 <text x="54" y="282" font-size="21" fill="#d1d9ff">Frontend developer   ·   Malaysia</text>
 <g id="green">
 <g stroke-width="1.8" stroke-linejoin="round">

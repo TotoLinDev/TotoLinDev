@@ -1,4 +1,4 @@
-<img width="100%" src="assets/intro.svg" alt="Hi, I’m Toto. Frontend developer in Malaysia. I build web and iPhone apps.">
+<img width="100%" src="assets/intro.svg" alt="Hi, I’m Toto. Frontend developer in Malaysia. I love computers and coding.">
 
 <p align="center"><a href="https://a215445-coder.github.io/quickukm/">Campus map ↗</a> &nbsp; · &nbsp; <a href="https://a215445-coder.github.io/signallab-hci-security/">Security simulator ↗</a> &nbsp; · &nbsp; <a href="https://github.com/a215445-coder?tab=repositories">All repositories ↗</a></p>
 
