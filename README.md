@@ -63,6 +63,14 @@ A friend pays for dinner. Everyone else taps the dishes they shared. I built the
 
 </details>
 
+## Open source
+
+### [TrguiNG](https://github.com/openscopeproject/TrguiNG) · Contributor
+
+A remote GUI for Transmission. I added error-based grouping to the filter sidebar — [PR #357](https://github.com/openscopeproject/TrguiNG/pull/357) (merged).
+
+`TypeScript` `React` `Rust/Tauri`
+
 ## GitHub activity
 
 <img width="100%" src="assets/activity.svg" alt="GitHub activity and project breakdown">
