@@ -65,6 +65,12 @@ A friend pays for dinner. Everyone else taps the dishes they shared. I built the
 
 ## Open source
 
+### [BootstrapVueNext](https://github.com/bootstrap-vue-next/bootstrap-vue-next) · Contributor
+
+Bootstrap 5 components for Vue 3. I fixed `BFormTags` so its validation feedback is hidden when the message is empty — [PR #3407](https://github.com/bootstrap-vue-next/bootstrap-vue-next/pull/3407) (merged).
+
+`TypeScript` `Vue 3`
+
 ### [TrguiNG](https://github.com/openscopeproject/TrguiNG) · Contributor
 
 A remote GUI for Transmission. I added error-based grouping to the filter sidebar — [PR #357](https://github.com/openscopeproject/TrguiNG/pull/357) (merged).
