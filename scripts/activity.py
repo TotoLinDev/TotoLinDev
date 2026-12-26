@@ -1,4 +1,4 @@
-import os, json, datetime as dt, collections, urllib.request, sys
+import os, json, datetime as dt, collections, urllib.request, urllib.parse, subprocess, sys
 from pathlib import Path
 from html import escape
 from math import log
@@ -31,6 +31,7 @@ else:
     col=user['contributionsCollection']
     days={dt.date.fromisoformat(d['date']):d['contributionCount'] for w in col['contributionCalendar']['weeks'] for d in w['contributionDays']}
     end=max(days)
+    contributions=sum(days.values())
     stats=[('Public projects',len(repos)),('Stars',sum(r['stargazerCount'] for r in repos)),('Commits · year',col['totalCommitContributions']),('PRs · year',col['totalPullRequestContributions'])]
     bars=collections.Counter()
     for r in repos:
@@ -81,3 +82,16 @@ label(35,400,note,16)
 label(715,400,'Updated  '+str(end),16)
 s.append('</g></svg>')
 Path('assets/activity.svg').write_text(''.join(s))
+if not snapshot:
+    summary={'contributions':contributions,'publicProjects':len(repos),'prsThisYear':col['totalPullRequestContributions']}
+    stats_path=Path('assets/stats.json')
+    try:
+        qs=urllib.parse.urlencode({'q':'is:pr is:merged author:TotoLinDev','per_page':1})
+        req=urllib.request.Request('https://api.github.com/search/issues?'+qs,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+        summary['mergedPRs']=json.load(urllib.request.urlopen(req,timeout=40))['total_count']
+    except Exception as e:
+        print('Merged PR lookup failed:',e,file=sys.stderr)
+        summary['mergedPRs']=json.loads(stats_path.read_text()).get('mergedPRs',0) if stats_path.exists() else 0
+    stats_path.write_text(json.dumps(summary,indent=2)+'\n')
+    if os.environ.get('GITHUB_ACTIONS')=='true':
+        subprocess.run(['git','add','assets/stats.json'],check=True)

@@ -81,4 +81,10 @@ A remote GUI for Transmission. I added error-based grouping to the filter sideba
 
 <img width="100%" src="assets/activity.svg" alt="GitHub activity and project breakdown">
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=TotoLinDev&amp;label=Profile%20views&amp;color=6754cc&amp;style=flat" alt="Profile views"></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=TotoLinDev&amp;label=Profile%20views&amp;color=6754cc&amp;style=flat" alt="Profile views">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FTotoLinDev%2FTotoLinDev%2Fmain%2Fassets%2Fstats.json&amp;query=%24.contributions&amp;label=Contributions%20%C2%B7%20year&amp;color=6754cc&amp;style=flat" alt="Contributions this year">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FTotoLinDev%2FTotoLinDev%2Fmain%2Fassets%2Fstats.json&amp;query=%24.publicProjects&amp;label=Public%20projects&amp;color=6754cc&amp;style=flat" alt="Public projects">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FTotoLinDev%2FTotoLinDev%2Fmain%2Fassets%2Fstats.json&amp;query=%24.prsThisYear&amp;label=PRs%20%C2%B7%20year&amp;color=6754cc&amp;style=flat" alt="Pull requests this year">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FTotoLinDev%2FTotoLinDev%2Fmain%2Fassets%2Fstats.json&amp;query=%24.mergedPRs&amp;label=Merged%20PRs&amp;color=6754cc&amp;style=flat" alt="Merged pull requests">
+</p>
